@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Interval</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sat, 28 Feb 2026 22:38:59 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/supercommonsystems/interval-updates/main/Interval-1.0-1.zip" length="3519232" type="application/octet-stream"/>
+        </item>
+    </channel>
+</rss>

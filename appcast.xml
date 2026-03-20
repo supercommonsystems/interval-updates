@@ -4,11 +4,11 @@
         <title>Interval</title>
         <item>
             <title>1.0</title>
-            <pubDate>Fri, 20 Mar 2026 20:03:48 +0100</pubDate>
+            <pubDate>Fri, 20 Mar 2026 21:03:42 +0100</pubDate>
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/supercommonsystems/interval-updates/main/Interval-1.0-1.zip" length="3539776" type="application/octet-stream" sparkle:edSignature="2Ss7Fl6jr3e4XNlHy9w2pykAyHX7PbNshTAtdNP4stNvozPaTjLYRBfHo232Rs0/LaTw66BZmbATO+9gf2FIBA=="/>
+            <enclosure url="https://raw.githubusercontent.com/supercommonsystems/interval-updates/main/Interval-1.0-1.zip" length="3539742" type="application/octet-stream" sparkle:edSignature="LL073Qk+Z8qDgMuCY4lk713r2xWfPOZn9z/JUi2Q7k2Hc4bmKw2LZAebgXpDo2gxQCTbf2d1RfpVFJAxtdL9BQ=="/>
         </item>
     </channel>
 </rss>
